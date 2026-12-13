@@ -1,0 +1,111 @@
+{
+  "titulo": "Judo paso a paso y sin lesiones",
+  "subtitulo": "Las técnicas base del principiante, explicadas con biomecánica y evidencia",
+  "kicker_portada": "Ciencias del deporte · Artes marciales",
+  "intro": "Kodokan, Tokio, 1882. Jigoro Kano creó un arte que vence con técnica, no con fuerza bruta. Aquí tienes la ruta de aprendizaje: caer, agarrar, proyectar y controlar, en ese orden.",
+  "tarjetas": [
+    {
+      "kicker": "Paso 1 · El principio",
+      "titulo": "Toda proyección tiene 3 fases",
+      "bullets": [
+        "Kuzushi: desequilibrar. Sacar el centro de masa del rival de su base.",
+        "Tsukuri: entrar. Colocar tu cuerpo en la posición exacta.",
+        "Kake: ejecutar. Aplicar la fuerza final que completa la técnica.",
+        "Sin kuzushi no hay proyección: solo choque de fuerzas."
+      ]
+    },
+    {
+      "kicker": "Paso 2 · Ukemi (caídas)",
+      "titulo": "Aprende a caer antes que a proyectar",
+      "bullets": [
+        "Mentón al pecho: la cabeza nunca toca el tatami.",
+        "Espalda redondeada, como una mecedora.",
+        "Palmea el suelo con los brazos a unos 45° para repartir el impacto.",
+        "Practica atrás, de lado, de frente y rodando."
+      ]
+    },
+    {
+      "kicker": "Paso 3 · Kumikata (agarre)",
+      "titulo": "El agarre gana el combate",
+      "bullets": [
+        "Mano izquierda: manga derecha del rival, a la altura del codo.",
+        "Mano derecha: solapa izquierda, a la altura de la clavícula.",
+        "Codos cerca del cuerpo y rodillas algo flexionadas.",
+        "Desplázate arrastrando los pies, sin cruzarlos."
+      ]
+    },
+    {
+      "kicker": "Paso 4 · O-goshi",
+      "titulo": "Gran proyección de cadera",
+      "bullets": [
+        "Kuzushi: tira de la manga hacia delante y arriba.",
+        "Tsukuri: gira 180° y mete tu cadera por debajo de la suya; abraza su cintura.",
+        "Kake: extiende las piernas y rota el tronco.",
+        "Error típico: cadera alta. El rival no despega."
+      ]
+    },
+    {
+      "kicker": "Paso 5 · Osoto-gari",
+      "titulo": "Gran siega exterior",
+      "bullets": [
+        "Kuzushi: tira en diagonal hacia atrás del rival.",
+        "Tsukuri: pie de apoyo junto al suyo, pecho contra pecho.",
+        "Kake: siega su pierna con la parte posterior de la tuya.",
+        "Error típico: segar sin haber roto el equilibrio."
+      ]
+    },
+    {
+      "kicker": "Paso 6 · Ippon-seoi-nage",
+      "titulo": "Carga sobre el hombro con un brazo",
+      "bullets": [
+        "Kuzushi: tira de la manga hacia delante.",
+        "Tsukuri: gira de espaldas, atrapa su axila y flexiona las rodillas.",
+        "Kake: extiende las piernas e inclina el tronco adelante.",
+        "Ideal para judokas bajos y ágiles. Error típico: entrar con piernas rectas."
+      ]
+    },
+    {
+      "kicker": "Paso 7 · Ouchi-gari",
+      "titulo": "Gran siega interior",
+      "bullets": [
+        "Kuzushi: empuja al rival hacia atrás.",
+        "Tsukuri: paso corto hacia dentro, tu pierna entre las suyas.",
+        "Kake: siega su pierna en semicírculo mientras empujas.",
+        "Combínala: si el rival empuja para defenderse, entra en seoi-nage."
+      ]
+    },
+    {
+      "kicker": "Paso 8 · Kesa-gatame",
+      "titulo": "Control en el suelo",
+      "bullets": [
+        "Siéntate al lado del rival, que queda de espaldas.",
+        "Controla su brazo bajo tu axila y rodea su cuello.",
+        "Piernas abiertas para tener una base amplia.",
+        "Regla de oro: si el otro golpea 2 veces el tatami, sueltas de inmediato."
+      ]
+    },
+    {
+      "kicker": "Errores comunes",
+      "titulo": "Cuatro errores que cuestan caro",
+      "bullets": [
+        "Proyectar con fuerza bruta en vez de desequilibrar.",
+        "Saltar a técnicas avanzadas sin dominar el ukemi.",
+        "Mirar al suelo y perder la postura.",
+        "Entrenar sin entrenador certificado ni tatami reglamentario."
+      ]
+    }
+  ],
+  "recuadro": {
+    "kicker": "Dato clave · Transparencia",
+    "titulo": "Seguridad antes que medalla",
+    "texto": "EVIDENCIA FUERTE: una revisión sistemática halló un riesgo de lesión del 11-12 % en los Olímpicos de 2008 y 2012; ser proyectado fue el mecanismo más común. Detén la práctica y acude a urgencias ante pérdida de conocimiento, cefalea intensa, vómito, confusión o dolor de cuello con hormigueo. LIMITACIÓN: las dosis de práctica y la secuencia de pasos son consenso de enseñanza, no resultado de ensayos clínicos.",
+    "nota": "Este carrusel no sustituye a un entrenador certificado ni la valoración médica previa al deporte."
+  },
+  "conclusion": "El judo eficaz no es el más fuerte, sino el más inteligente: desequilibra antes de proyectar y cae bien antes de atacar.",
+  "cta": "Guarda este carrusel y compártelo con quien quiere empezar en el judo.",
+  "firma": "CMV · Colombia, El País de la Maravilla — Cuidemos Nuestro País",
+  "referencias": [
+    "Imamura RT, et al. A three-dimensional analysis of the center of mass for three different judo throwing techniques. J Sports Sci Med. 2006;5(CSSI):122-31. PMID: 24357984.",
+    "Pocecco E, et al. Injuries in judo: a systematic literature review including suggestions for prevention. Br J Sports Med. 2013;47(18):1139-43. doi:10.1136/bjsports-2013-092886."
+  ]
+}
